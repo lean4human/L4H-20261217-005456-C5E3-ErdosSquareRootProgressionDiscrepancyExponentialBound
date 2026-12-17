@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005456-C5E3-ErdosSquareRootProgressionDiscrepancyExponentialBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e5e15439897b4647dcd1f138646a7760cdb73ac7a4f7ad00ff9898c1d0ecb64b",
+      "source": {
+        "revision": "54839d2522555a87ee550397d14aadfa409ed64f",
+        "path": "README.md",
+        "sha256": "2bc46437a872b2ed93b276e5cda4efd0d94cd0843095b1bf9311c7933798e1c0",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős Problems 176, problem statement, the displayed bound after “or”, with threshold the square root of the progression length.",
+        "prior_credit": "Erdős and Graham raised the square-root scale with a strict inequality. Bloom’s Problem 176 uses the inclusive threshold. KitaKen1 gives a fifth-degree bound for that inclusive threshold for lengths at least two."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $C>1$ such that $N(k,\\sqrt{k})\\le C^k$ for every integer $k\\ge 1$?",
+          "title": "Exponential interval bound for square-root discrepancy in Erdős Problem 176",
+          "value": "This target tests whether an exponential interval length forces a square-root amount of imbalance in a progression of the specified length."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C>1$，使得每个整数 $k\\ge 1$ 都满足 $N(k,\\sqrt{k})\\le C^k$？",
+          "title": "埃尔德什第 176 题的等差数列平方根偏差指数上界",
+          "value": "这个目标判断指数长度的区间能否保证一条指定长度的等差数列达到平方根量级的偏差。"
+        }
+      }
+    }
+  }
 }
